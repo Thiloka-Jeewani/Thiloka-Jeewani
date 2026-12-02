@@ -7,6 +7,7 @@
 ### Building intelligent applications. Creating meaningful solutions.
 
 AI & Machine Learning Undergraduate at **SLIIT**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3200&pause=1100&color=8B5CF6&center=true&vCenter=true&width=780&lines=Building+intelligent%2C+real-world+applications;AI+%26+Machine+Learning+%7C+Full-Stack+Development;Learning%2C+building%2C+and+improving+every+day" alt="Animated introduction" />
 
 <br/>
 
@@ -23,8 +24,8 @@ AI & Machine Learning Undergraduate at **SLIIT**
 <img src="https://img.shields.io/badge/GitHub-29243D?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
-<br/><br/>
-
+<br/>
+<br/>
 <img src="https://img.shields.io/badge/CGPA-3.48%2F4.00-8B5CF6?style=flat-square"/>
 <img src="https://img.shields.io/badge/Specialization-Artificial%20Intelligence-6D5BD0?style=flat-square"/>
 <img src="https://img.shields.io/badge/Available-For%20Internships-23865B?style=flat-square"/>
