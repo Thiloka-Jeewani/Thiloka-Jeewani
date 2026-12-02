@@ -1,4 +1,3 @@
-
 <!-- ========================================================= -->
 <!-- THILOKA JEEWANI KULATHUNGA | GITHUB PROFILE README         -->
 <!-- Theme: Midnight Violet | AI & Software Engineering        -->
