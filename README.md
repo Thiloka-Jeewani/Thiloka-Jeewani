@@ -7,7 +7,7 @@
 
 # Hi, I'm Thiloka Jeewani Kulathunga 👋
 
-<img width="100%" src=""https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3200&pause=1100&color=8B5CF6&center=true&vCenter=true&width=780&lines=Building+intelligent%2C+real-world+applications;AI+%26+Machine+Learning+%7C+Full-Stack+Development;Learning%2C+building%2C+and+improving+every+day" alt="Animated introduction" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:171329,50:49358A,100:9B7BDF&text=THILOKA%20JEEWANI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20%7C%20Full-Stack%20Development&descSize=16&descAlignY=58&animation=fadeIn&stroke=A78BFA&strokeWidth=1" />
 
 <br/>
 
