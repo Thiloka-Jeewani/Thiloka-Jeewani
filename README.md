@@ -1,278 +1,442 @@
 
+<!-- ========================================================= -->
+<!-- THILOKA JEEWANI KULATHUNGA | GITHUB PROFILE README         -->
+<!-- Theme: Midnight Violet | AI & Software Engineering        -->
+<!-- ========================================================= -->
+
 <div align="center">
 
-# 👋 Hi, I'm Thiloka Jeewani Kulathunga
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:171329,50:49358A,100:9B7BDF&text=THILOKA%20JEEWANI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20%7C%20Full-Stack%20Development&descSize=16&descAlignY=58&animation=fadeIn&stroke=A78BFA&strokeWidth=1" />
 
-### AI & Machine Learning Undergraduate | Full-Stack Developer
+<br/>
 
-Building intelligent applications. Solving real-world problems. Turning ideas into software.
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Machine+Learning;Generative+AI+%7C+RAG+%7C+Agentic+AI;Full-Stack+Software+Development;Building+Projects+That+Make+an+Impact" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=BCA7FF&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+Real-World+Applications;Generative+AI+%7C+RAG+%7C+Agentic+AI;Full-Stack+Software+Development;Learn.+Build.+Innovate.+Repeat." />
 
 <br/>
 
 <a href="https://thiloka-portfolio-website.netlify.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/thiloka-kulathunga-b6662433b/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:thilokajeewani888@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-CB4455?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://github.com/Thiloka-Jeewani">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-242238?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**Open to AI/ML Engineer, Software Engineer & Full-Stack Developer Internship Opportunities**
+<img src="https://komarev.com/ghpvc/?username=Thiloka-Jeewani&label=PROFILE%20VISITORS&color=8B5CF6&style=flat-square" />
+
+<br/><br/>
+
+**AI & Machine Learning Undergraduate | Aspiring AI Engineer**
+
+*Turning ideas into intelligent solutions and meaningful applications.*
+
+<br/>
+
+<img src="https://img.shields.io/badge/SLIIT-Information%20Technology-6D5BD0?style=flat-square" />
+<img src="https://img.shields.io/badge/Specialization-Artificial%20Intelligence-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/CGPA-3.48%2F4.00-16A085?style=flat-square" />
+<img src="https://img.shields.io/badge/Status-Open%20to%20Internships-16A34A?style=flat-square" />
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## ◈ Navigation
 
-I'm a third-year **BSc (Hons) Information Technology undergraduate specializing in Artificial Intelligence at SLIIT**, with a CGPA of **3.48/4.00**.
+<div align="center">
 
-I'm passionate about combining artificial intelligence with practical software engineering to create meaningful, intelligent applications.
+[About Me](#-about-me) ·
+[Tech Stack](#-technology-stack) ·
+[Projects](#-featured-projects) ·
+[Experience](#-hackathons--collaboration) ·
+[Certifications](#-certifications--learning) ·
+[GitHub Analytics](#-github-analytics) ·
+[Connect](#-lets-connect)
 
-My interests span the entire development journey — from exploring datasets and training machine learning models to designing APIs, building responsive interfaces, and developing AI-powered systems.
-
-- 🎓 AI Specialization Undergraduate at SLIIT
-- 🤖 Exploring Machine Learning, Generative AI, RAG & Agentic AI
-- 💻 Developing full-stack applications and RESTful APIs
-- 📊 Interested in data science, NLP and intelligent automation
-- 🧩 Enjoy solving technical challenges and collaborating on projects
-- 🚀 Continuously learning and transforming ideas into working solutions
-
-**My approach:** Learn continuously. Build consistently. Improve relentlessly.
+</div>
 
 ---
 
-## 🧠 Technical Expertise
+## 👩🏻‍💻 About Me
+
+Hello! I'm **Thiloka Jeewani Kulathunga**, a third-year BSc (Hons) Information Technology undergraduate specializing in **Artificial Intelligence at Sri Lanka Institute of Information Technology (SLIIT)**.
+
+I'm passionate about developing intelligent software solutions that combine machine learning, data science and modern software engineering.
+
+I enjoy exploring how AI can solve practical problems, building full-stack applications, experimenting with intelligent systems and continuously improving my technical skills.
+
+My development interests include:
+
+- 🤖 Artificial Intelligence and Machine Learning
+- 🧠 Generative AI, RAG and Agentic AI
+- 📊 Data Science and Natural Language Processing
+- 💻 Full-Stack Web Application Development
+- ⚙️ Backend Engineering and RESTful APIs
+- 🔍 Software Design, Testing and Problem Solving
+
+### Quick Profile
+
+| Category | Details |
+|:--|:--|
+| 🎓 Education | BSc (Hons) Information Technology |
+| 🏛️ University | SLIIT, Sri Lanka |
+| 🧠 Specialization | Artificial Intelligence |
+| 📈 Academic Performance | 3.48 / 4.00 CGPA |
+| 💻 Primary Languages | Python, Java, JavaScript, TypeScript |
+| 🤖 Main Interest | AI & Machine Learning Engineering |
+| 🌱 Currently Exploring | RAG, Generative AI, Agentic AI |
+| 🎯 Career Goal | AI Engineer / Software Engineer |
+
+### What I'm Currently Doing
+
+- 🔭 Developing AI-driven and full-stack applications.
+- 🌱 Exploring Generative AI, Retrieval-Augmented Generation and intelligent agents.
+- 🧪 Improving my machine learning and model evaluation skills.
+- 🤝 Participating in collaborative university projects and technical challenges.
+- 🎯 Seeking opportunities to gain industry experience and contribute to real-world software projects.
+
+---
+
+## ◈ Technology Stack
+
+Technologies and tools I have explored through academic work, personal projects and collaborative development.
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts&theme=dark" />
 </p>
 
 ### Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,figma" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,figma&theme=dark" />
 </p>
 
 ### Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,flask" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,flask&theme=dark" />
 </p>
 
-### Databases
+### Database Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark" />
 </p>
 
-### AI, Machine Learning & Data Science
+### Artificial Intelligence & Data Science
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+<p align="left">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
 </p>
 
-**Areas of Interest**
+**Areas of Knowledge**
 
-`Machine Learning` · `Exploratory Data Analysis` · `Feature Engineering` · `Model Evaluation` · `Natural Language Processing` · `Generative AI` · `Prompt Engineering` · `Retrieval-Augmented Generation` · `Agentic AI`
+`Machine Learning` · `Data Preprocessing` · `Exploratory Data Analysis` · `Feature Engineering` · `Classification` · `Model Evaluation` · `NLP Fundamentals` · `Prompt Engineering` · `RAG Fundamentals`
 
-### Developer Tools & Platforms
+### Development Tools & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux,docker,postman" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,linux,docker&theme=dark" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## ◈ Featured Projects
 
-A selection of projects where I explore AI, software engineering, application development and real-world problem solving.
+A collection of projects showcasing my interests in AI, machine learning, full-stack engineering and practical software development.
 
-### 🤖 Artificial Intelligence & Machine Learning
+<div align="center">
+
+### 🤖 AI & Machine Learning
+
+</div>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### ✈️ Lanka Travels
+### ✈️ Lanka Travels
+
 **AI-Powered Travel Planning System**
 
-A personalized Sri Lankan travel planning platform combining machine learning recommendations with full-stack application development.
+A personalized travel planning platform designed around Sri Lankan tourism.
 
-- ML-based travel recommendations
-- Personalized itineraries
-- REST API development
-- Database integration
-- Interactive travel experiences
+**Key Features**
+- Personalized travel recommendations
+- Machine learning-based predictions
+- Travel itinerary generation
+- Hotel and activity recommendations
+- Interactive route maps
+- PDF itinerary generation
 
-**Tech:** Python · Flask · React · TypeScript · MySQL · Scikit-learn
+**Technology Stack**
 
-[View Repository →](https://github.com/Thiloka-Jeewani/AI-Powered-Travel-Planning-System-Lanka-Travels-)
+`Python` `Flask` `React` `TypeScript` `MySQL` `Scikit-learn`
+
+<a href="https://github.com/Thiloka-Jeewani/AI-Powered-Travel-Planning-System-Lanka-Travels-">View Repository →</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### 🎬 Movie-Sentibot
-**NLP-Based Sentiment Analysis**
+### 🎬 Movie-Sentibot
 
-An NLP application designed to analyze movie reviews and classify sentiment.
+**NLP-Based Movie Sentiment Analysis**
 
+An application exploring natural language processing and sentiment classification of movie reviews.
+
+**Key Features**
 - Text preprocessing
 - Sentiment classification
-- Natural language processing
+- NLP techniques
+- Review analysis
 - Data visualization
 
-**Tech:** Python · NLP · Machine Learning
+**Technology Stack**
 
-[View Repository →](https://github.com/Thiloka-Jeewani/MOVIE-SENTIBOT-NLP-Based-Solution-for-Movie-Review-Sentiment-Analysis)
+`Python` `NLP` `Machine Learning`
+
+<a href="https://github.com/Thiloka-Jeewani/MOVIE-SENTIBOT-NLP-Based-Solution-for-Movie-Review-Sentiment-Analysis">View Repository →</a>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### 📊 Telecom Customer Churn Prediction
+### 📊 Telecom Customer Churn Prediction
+
 **Machine Learning Classification**
 
-A collaborative machine learning project exploring customer churn prediction through data preparation and classification.
+A collaborative ML project focused on analyzing customer data and predicting potential telecom customer churn.
 
-- Data preprocessing
+**Key Features**
+- Data cleaning and preprocessing
 - Exploratory data analysis
-- Classification models
+- Classification experiments
 - Model evaluation
 
-**Tech:** Python · Pandas · NumPy · Scikit-learn
+**Technology Stack**
 
-[View Repository →](https://github.com/Thiloka-Jeewani/IT3091_Telecom_Churn_Team_2026-AI-17)
+`Python` `Pandas` `NumPy` `Scikit-learn`
+
+<a href="https://github.com/Thiloka-Jeewani/IT3091_Telecom_Churn_Team_2026-AI-17">View Repository →</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### 🧠 NeuroForge
+### 🧠 NeuroForge
+
 **IFS × SLIIT CodeFest 2026**
 
-An AI-focused collaborative solution developed as part of a four-member hackathon team.
+An AI-focused collaborative project developed with a four-member team during a technical hackathon.
 
-- Collaborative problem solving
-- AI-focused development
-- Team-based implementation
+**Focus Areas**
+- Collaborative development
+- AI-based problem solving
+- Team communication
+- Technical implementation
 
-[View Team Repository →](https://github.com/BinaliAssalaarachchi/NeuroForge-Codefest2026)
+<a href="https://github.com/BinaliAssalaarachchi/NeuroForge-Codefest2026">View Team Repository →</a>
 
 </td>
 </tr>
 </table>
 
+<div align="center">
+
 ### 💻 Full-Stack & Software Engineering
 
-| Project | Description | Technologies |
-|---|---|---|
-| ☀️ [Smart Solar Platform](https://github.com/ThisulHerath/Smart-Solar-Installation-Grid-Compliance-Platform) | Solar installation and grid compliance platform with AI-assisted safety checks | Full-Stack Development |
-| 🚌 [Sri Lanka Bus Tracker](https://github.com/Thiloka-Jeewani/sri-lanka-bus-tracker) | Public transport information and bus-tracking application | Software Development |
-| 🍽️ [ShareBite LK](https://sharebitelk-sjkv.vercel.app/) | Community-focused surplus food sharing platform | MERN Stack |
-| 🚗 [DriveMate](https://github.com/Thiloka-Jeewani/Car-Rental-System---Vehicle-Management-module) | Vehicle rental and management system | Java · Database |
-| 🧺 [FreshWash](https://github.com/Thiloka-Jeewani/Web-based_Laundry-management-system) | Web-based laundry management application | Spring Boot · MySQL |
-| 🌱 IoT Smart Greenhouse | Sensor-based environmental monitoring and automation prototype | IoT |
+</div>
+
+| Project | Overview | Repository / Demo |
+|:--|:--|:--|
+| ☀️ Smart Solar Platform | Solar installation and grid compliance with AI-assisted safety checks | [GitHub](https://github.com/ThisulHerath/Smart-Solar-Installation-Grid-Compliance-Platform) · [Live Demo](https://smart-solar-installation-grid-compl-ten.vercel.app/) |
+| 🚌 Sri Lanka Bus Tracker | Public transport information and bus-tracking application | [GitHub](https://github.com/Thiloka-Jeewani/sri-lanka-bus-tracker) |
+| 🍽️ ShareBite LK | Community-focused surplus food sharing platform | [Live Demo](https://sharebitelk-sjkv.vercel.app/) |
+| 🚗 DriveMate | Vehicle rental and management system | [GitHub](https://github.com/Thiloka-Jeewani/Car-Rental-System---Vehicle-Management-module) |
+| 🧺 FreshWash | Web-based laundry management application | [GitHub](https://github.com/Thiloka-Jeewani/Web-based_Laundry-management-system) |
+| 🌱 IoT Smart Greenhouse | Sensor-based environmental monitoring and automation prototype | Academic Project |
+| 💼 Personal Portfolio | Responsive personal website showcasing my work | [GitHub](https://github.com/Thiloka-Jeewani/Thiloka-portfolio) · [Live Website](https://thiloka-portfolio-website.netlify.app/) |
 
 ---
 
-## 🏆 Hackathons & Collaboration
+## ◈ Hackathons & Collaboration
 
-### 🧠 IFS × SLIIT CodeFest 2026
-**Team NeuroForge**
+### 🧠 IFS × SLIIT CodeFest 2026 — NeuroForge
 
-Collaborated with a four-member team to develop an AI-focused solution, gaining experience in teamwork, problem-solving and collaborative software development.
+Collaborated with a four-member team to develop an AI-focused solution.
 
-[Explore Team Project →](https://github.com/BinaliAssalaarachchi/NeuroForge-Codefest2026)
+**What I gained:**
+- Collaborative software development
+- Team-based problem solving
+- Working within a time-constrained environment
+- Experience in AI-focused project development
 
-### ⚡ Mini Hackathon – ShareBite LK
+[Explore Team Repository →](https://github.com/BinaliAssalaarachchi/NeuroForge-Codefest2026)
 
-Worked with a team to develop a community-driven surplus food sharing platform using the MERN stack in a time-constrained development environment.
+### ⚡ Mini Hackathon — ShareBite LK
+
+Collaborated on a community-oriented surplus food sharing platform using the MERN stack.
+
+**Project Focus:** Connecting surplus food with people who could benefit from it.
 
 [Explore Live Application →](https://sharebitelk-sjkv.vercel.app/)
 
 ---
 
-## 📜 Certifications & Professional Learning
+## ◈ Certifications & Learning
 
-- AI/ML Engineer – Stage 1 — SLIIT
-- Networking Basics — Cisco Networking Academy
-- Frontend Web Development — University of Moratuwa
-- Web Design for Beginners — University of Moratuwa
-- Python for Beginners — University of Moratuwa
+| Certification | Issuing Institution |
+|:--|:--|
+| AI/ML Engineer – Stage 1 | SLIIT |
+| Networking Basics | Cisco Networking Academy |
+| Frontend Web Development | University of Moratuwa |
+| Web Design for Beginners | University of Moratuwa |
+| Python for Beginners | University of Moratuwa |
 
 ---
 
-## 📈 GitHub Analytics
+## ◈ Currently Exploring
+
+I believe in continuous learning and building practical knowledge through experimentation.
+
+<table>
+<tr>
+<td width="50%">
+
+**🤖 Artificial Intelligence**
+
+- Generative AI
+- Retrieval-Augmented Generation
+- Agentic AI
+- Intelligent Agents
+
+</td>
+<td width="50%">
+
+**💻 Software Engineering**
+
+- Scalable application development
+- Backend architecture
+- API integration
+- Software design principles
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**📊 Data & Machine Learning**
+
+- Advanced ML techniques
+- Model optimization
+- Feature engineering
+- NLP applications
+
+</td>
+<td width="50%">
+
+**🚀 Professional Development**
+
+- Technical communication
+- Team collaboration
+- Problem solving
+- Industry best practices
+
+</td>
+</tr>
+</table>
+
+---
+
+## ◈ GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Thiloka-Jeewani&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Thiloka-Jeewani&show_icons=true&hide_border=true&bg_color=151326&title_color=BCA7FF&icon_color=A78BFA&text_color=E5E1F5&rank_icon=github&include_all_commits=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiloka-Jeewani&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Thiloka-Jeewani&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiloka-Jeewani&layout=compact&hide_border=true&bg_color=151326&title_color=BCA7FF&text_color=E5E1F5&langs_count=8" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Thiloka-Jeewani&theme=tokyonight&no-frame=true&row=1&column=6" />
+<img width="75%" src="https://streak-stats.demolab.com?user=Thiloka-Jeewani&hide_border=true&background=151326&ring=A78BFA&fire=E0B0FF&currStreakLabel=BCA7FF&sideLabels=BCA7FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAA3C4" />
+
+<br/><br/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Thiloka-Jeewani&bg_color=151326&color=BCA7FF&line=8B5CF6&point=E0B0FF&area=true&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Thiloka-Jeewani&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6" />
 
 </div>
 
 ---
 
-## 🌱 Currently Exploring
+## ◈ Contribution Journey
 
-I'm continuously expanding my knowledge in areas that connect AI research with practical software development.
+<div align="center">
 
-- Generative AI applications
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI systems and intelligent agents
-- Advanced Machine Learning techniques
-- NLP and intelligent automation
-- Scalable backend and full-stack architectures
+<img src="https://raw.githubusercontent.com/Thiloka-Jeewani/Thiloka-Jeewani/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
+
+</div>
 
 ---
 
-## 🤝 Let's Connect
+## ◈ Beyond Coding
 
-I'm always interested in connecting with developers, learning from experienced engineers, collaborating on innovative projects and exploring internship opportunities.
+When I'm not coding, I enjoy:
+
+- 🌍 Exploring new places and discovering different experiences.
+- 🎬 Watching movies and exploring creative storytelling.
+- 🎵 Listening to music.
+- 🏎️ Following Formula 1.
+- 💡 Learning new technologies and creative ideas.
+
+---
+
+## ◈ Let's Connect
+
+I'm always interested in meeting developers, collaborating on meaningful projects, learning from experienced professionals and exploring opportunities in AI and software engineering.
 
 <div align="center">
 
 <a href="https://thiloka-portfolio-website.netlify.app/">
-<img src="https://img.shields.io/badge/Explore_My_Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20My%20Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/thiloka-kulathunga-b6662433b/">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="mailto:thilokajeewani888@gmail.com">
-<img src="https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Send%20an%20Email-CB4455?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**💜 Turning ideas into intelligent solutions, one project at a time.**
+**Open to AI/ML, Software Engineering & Full-Stack Internship Opportunities**
 
-<img src="https://komarev.com/ghpvc/?username=Thiloka-Jeewani&label=PROFILE+VIEWS&color=8B5CF6&style=flat" />
+<br/>
+
+*Building today. Innovating tomorrow.*
+
+💜 **Turning data into decisions and ideas into applications.**
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9B7BDF,50:49358A,100:171329&height=110&section=footer" />
 
 </div>
