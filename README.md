@@ -1,5 +1,34 @@
 <div align="center">
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10101D"/>
+      <stop offset="0.55" stop-color="#21183B"/>
+      <stop offset="1" stop-color="#35236B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
 
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <circle cx="1040" cy="65" r="180" fill="#8B5CF6" opacity=".09"/>
+  <circle cx="1090" cy="220" r="110" fill="#A78BFA" opacity=".10"/>
+  <circle cx="890" cy="150" r="95" stroke="#A78BFA" stroke-opacity=".18" stroke-width="1.5"/>
+  <circle cx="890" cy="150" r="65" stroke="#A78BFA" stroke-opacity=".25" stroke-width="1.5"/>
+  <path d="M780 150H1000M890 40V260M812 72L968 228M968 72L812 228" stroke="#A78BFA" stroke-opacity=".18"/>
+  <circle cx="890" cy="150" r="9" fill="url(#accent)"/>
+  <circle cx="780" cy="150" r="4" fill="#C4B5FD"/>
+  <circle cx="1000" cy="150" r="4" fill="#C4B5FD"/>
+  <circle cx="890" cy="40" r="4" fill="#C4B5FD"/>
+  <circle cx="890" cy="260" r="4" fill="#C4B5FD"/>
+
+  <text x="75" y="90" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">AI • SOFTWARE • INNOVATION</text>
+  <text x="72" y="155" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="48" font-weight="bold">THILOKA JEEWANI</text>
+  <text x="76" y="200" fill="#D1C4F9" font-family="Arial,sans-serif" font-size="21">AI &amp; Machine Learning Undergraduate</text>
+  <text x="76" y="240" fill="#AFA6C9" font-family="Arial,sans-serif" font-size="16">Full-Stack Developer  |  Exploring Intelligent Technologies</text>
+</svg>
 <img src="assets/header.svg" width="100%" alt="Thiloka Jeewani - AI and Software Developer"/>
 
 <br/>
